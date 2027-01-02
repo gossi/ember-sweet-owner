@@ -82,8 +82,8 @@ importers:
         specifier: ^0.5.0
         version: 0.5.0
       ember-qunit:
-        specifier: ^9.2.1
-        version: 9.2.1(@ember/test-helpers@5.8.1(@babel/core@7.29.21)(@glint/template@1.11.0))(qunit@2.26.0)
+        specifier: ^9.3.0
+        version: 9.3.0(@ember/test-helpers@5.8.1(@babel/core@7.29.21)(@glint/template@1.11.0))(qunit@2.26.0)
       ember-resolver:
         specifier: ^13.3.0
         version: 13.3.0
@@ -2724,8 +2724,8 @@ packages:
   ember-polaris-service@0.5.0:
     resolution: {integrity: sha512-dugyu/H+h1dBjKpPQvQ/Mtml32lWnP7sDvMLKbqNnS2M8NGVQ/j7dov8FR0gAKwjWhCn+osUekGiG4PhEZ3wqg==}
 
-  ember-qunit@9.2.1:
-    resolution: {integrity: sha512-aZfX6A6092b1bTL6g+dj4gQT0a75YPli3/HBcTaS7AcGCqj/j2CU3FfPIz/ZZkeAe8oVGedttR1FB3Bs6LTEGw==}
+  ember-qunit@9.3.0:
+    resolution: {integrity: sha512-ADUjhlGR9suiGD9Hsdwjx06EQQCHWLqz5aFsOn0J4iDvADFBV7wVm4Ppx2DUXzEVq7kVG1C16dnnJZmyXHtLgA==}
     peerDependencies:
       '@ember/test-helpers': '>=3.0.3'
       qunit: ^2.13.0 || ^3.0.0
@@ -8036,7 +8036,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-qunit@9.2.1(@ember/test-helpers@5.8.1(@babel/core@7.29.21)(@glint/template@1.11.0))(qunit@2.26.0):
+  ember-qunit@9.3.0(@ember/test-helpers@5.8.1(@babel/core@7.29.21)(@glint/template@1.11.0))(qunit@2.26.0):
     dependencies:
       '@ember/test-helpers': 5.8.1(@babel/core@7.29.21)(@glint/template@1.11.0)
       '@embroider/addon-shim': 1.10.2
