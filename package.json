@@ -64,7 +64,7 @@
     "@babel/runtime": "^7.29.20",
     "@ember/app-tsconfig": "^2.1.0",
     "@ember/library-tsconfig": "^2.0.0",
-    "@ember/test-helpers": "^5.8.0",
+    "@ember/test-helpers": "^5.8.1",
     "@embroider/addon-dev": "^8.7.0",
     "@embroider/compat": "^4.1.30",
     "@embroider/core": "^4.6.11",
